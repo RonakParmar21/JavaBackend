@@ -1,11 +1,9 @@
 package com.module2.ronak.hw.module2SpringBootMVCAndRestfulAPIHW.controllers;
 
 import com.module2.ronak.hw.module2SpringBootMVCAndRestfulAPIHW.dto.DepartmentDTO;
-import com.module2.ronak.hw.module2SpringBootMVCAndRestfulAPIHW.entities.DepartmentEntity;
 import com.module2.ronak.hw.module2SpringBootMVCAndRestfulAPIHW.exceptions.ResourceNotFoundException;
 import com.module2.ronak.hw.module2SpringBootMVCAndRestfulAPIHW.services.DepartmentService;
 import jakarta.validation.Valid;
-import org.apache.coyote.Response;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
