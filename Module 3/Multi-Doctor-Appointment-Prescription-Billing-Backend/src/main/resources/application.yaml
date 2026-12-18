@@ -1,3 +1,19 @@
 spring:
   application:
     name: Multi-Doctor-Appointment-Prescription-Billing-Backend
+  datasource:
+    url: jdbc:mysql://localhost:3306/clinic_flow_db
+    username: root
+    password: admin
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+server:
+  port: 8080
