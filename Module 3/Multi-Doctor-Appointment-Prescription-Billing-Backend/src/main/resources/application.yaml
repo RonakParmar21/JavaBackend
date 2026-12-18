@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: Multi-Doctor-Appointment-Prescription-Billing-Backend
