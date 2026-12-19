@@ -33,5 +33,4 @@ public class BookResponseDTO {
     private String shelfLocation;
     private LocalDateTime createdAt;
     private LocalDateTime updatedAt;
-
 }
