@@ -11,6 +11,7 @@ import org.springframework.stereotype.Repository;
 
 import java.math.BigDecimal;
 import java.util.List;
+import java.util.Optional;
 
 @Repository
 public interface DoctorRepository extends JpaRepository<Doctor, Long> {
@@ -39,4 +40,5 @@ public interface DoctorRepository extends JpaRepository<Doctor, Long> {
                 d.department.id = :departmentId
            """)
     void deactivateAllByDepartmentId(@Param("departmentId") Long departmentId);
+    Optional<Doctor> findByIdAndIsAvailableTrue(Long id);
 }

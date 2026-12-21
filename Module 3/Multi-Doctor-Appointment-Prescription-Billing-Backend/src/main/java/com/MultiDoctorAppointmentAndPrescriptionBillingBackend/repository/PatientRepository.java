@@ -26,4 +26,5 @@ public interface PatientRepository extends JpaRepository<Patient, Long> {
     Optional<Patient> findByPhoneNo(String phone);
     Page<Patient> findByIsActiveTrue(Pageable pageable);
     Page<Patient> findByIsActiveTrueAndFullNameContainingIgnoreCase(String keyword, Pageable pageable);
+    Optional<Patient> findByIdAndIsActiveTrue(Long id);
 }
