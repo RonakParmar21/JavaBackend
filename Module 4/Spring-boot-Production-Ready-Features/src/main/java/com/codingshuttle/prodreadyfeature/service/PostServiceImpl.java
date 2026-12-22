@@ -39,6 +39,10 @@ public class PostServiceImpl implements PostService {
 
     @Override
     public PostDTO updatePost(PostDTO inputPost, Long postId) {
-        return null;
+        PostEntity postEntity = postRepository.findById(postId)
+                .orElseThrow(() -> new ResourceNotFoundException("Post not found with id: " + postId));
+        inputPost.setId(postId);
+        modelMapper.map(inputPost, postEntity);
+        return modelMapper.map(postRepository.save(postEntity), PostDTO.class);
     }
 }
